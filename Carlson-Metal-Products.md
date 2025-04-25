@@ -1,4 +1,3 @@
-```
 # Advanced Manufacturing Index Lifecycle Analysis and Categorization Report
 
 ## Firm Overview
@@ -39,4 +38,3 @@ The following table summarizes the assessments regarding the various advanced ma
 
 ## Conclusion
 Carlson Metal Products Inc. demonstrates a solid foundation in traditional sheet metal manufacturing. However, their lack of engagement with advanced technologies places them at a lower maturity level concerning the Advanced Manufacturing Index. Continued observation and potential investment in modern technologies may benefit their competitive position in the evolving manufacturing landscape.
-```
